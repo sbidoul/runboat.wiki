@@ -34,7 +34,7 @@ metadata:
 rules:
 - apiGroups: ["", "networking.k8s.io", "apps", "batch"]
   resources: ["*"]
-  verbs: ["*"]
+  verbs: ["get", "create", "update", "patch", "delete"]
 ---
 kind: RoleBinding
 apiVersion: rbac.authorization.k8s.io/v1
