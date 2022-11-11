@@ -11,6 +11,9 @@ controller:
   ingressClassResource:
     enabled: true
     default: true
+  config:
+    ssl-always-add-https: "true"
+    ssl-redirect: "false"
 ```
 
 Install/ugprade with `haproxy-ingress-upgrade.sh`:
