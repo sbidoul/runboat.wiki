@@ -5,3 +5,5 @@ Welcome to the runboat wiki!
 [[example docker compose]]
 
 [[ingress]]
+
+[[configuration hints]]
