@@ -13,6 +13,6 @@ The OCA instance has RUNBOAT_MAX_STARTED=150 for 128GB RAM and there is RAM to s
 
 **RUNBOAT_MAX_DEPLOYED**
 
-A deployed but not running build no CPU nor RAM but consumes disk space.
+A deployed (but not started build) uses no CPU nor RAM but consumes disk space.
 An build typically uses from 250 to 500MB.
 The OCA instance has RUNBOAT_MAX_DEPLOYED=7500 on a 4TB disk. 
